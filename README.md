@@ -17,3 +17,8 @@ Python · Java · JavaScript · HTML/CSS · React basics · FastAPI basics · Th
 - Instagram: https://www.instagram.com/lifeinframes2030/
 
 Vice President, Clebsch Robotics Club, PW IOI Lucknow. Always open to collaborating on games, AI and robotics projects!
+
+## 📊 GitHub Stats
+![Harsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=viveak15620-glitch&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=viveak15620-glitch&layout=compact&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=viveak15620-glitch&theme=tokyonight)
