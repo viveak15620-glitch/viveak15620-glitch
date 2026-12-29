@@ -1,4 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Harsh%20Yadav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Developer%20%7C%20AI%2FML%20%7C%20Robotics&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://raw.githubusercontent.com/viveak15620-glitch/viveak15620-glitch/main/assets/banner.png"/>
+
+<h1 align="center">Harsh Yadav</h1>
+<h3 align="center">Game Developer | AI/ML | Robotics</h3>
 
 <div align="center">
 
