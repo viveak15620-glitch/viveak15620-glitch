@@ -19,6 +19,6 @@ Python · Java · JavaScript · HTML/CSS · React basics · FastAPI basics · Th
 Vice President, Clebsch Robotics Club, PW IOI Lucknow. Always open to collaborating on games, AI and robotics projects!
 
 ## 📊 GitHub Stats
-![Harsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=viveak15620-glitch&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=viveak15620-glitch&layout=compact&theme=tokyonight)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=viveak15620-glitch&theme=tokyonight)
+![Repos Per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=viveak15620-glitch&theme=tokyonight)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=viveak15620-glitch&theme=tokyonight)
