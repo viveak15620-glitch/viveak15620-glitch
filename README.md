@@ -13,10 +13,11 @@
 
 | Project | What it is | Tech |
 |---|---|---|
-| **Shadowborn** | 2D cinematic side-scrolling action RPG — love, loss and revenge in an ancient Japanese kingdom | JavaScript |
-| **Black Boy Screen Pet** | Cute 3D desktop pet that walks, sleeps, teases and lives on your screen | Electron + Three.js |
-| **TITAN** | Cybersecurity vulnerability-scanning platform *(in development)* | FastAPI + React |
-| **SkillSwap** | Peer-to-peer skill exchange with time credits | JavaScript |
+| **[Shadowborn](https://github.com/viveak15620-glitch/Shadowborn)** | 2D cinematic side-scrolling action RPG — love, loss and revenge in an ancient Japanese kingdom | JavaScript |
+| **[Black Boy Screen Pet](https://github.com/viveak15620-glitch/Black-Boy-Screen-Pet)** | Cute 3D desktop pet that walks, sleeps, teases and lives on your screen | Electron + Three.js |
+| **[TITAN](https://github.com/viveak15620-glitch/Project-TITAN)** | Cybersecurity vulnerability-scanning platform *(in development)* | FastAPI + React |
+| **[SkillSwap](https://github.com/viveak15620-glitch/skilswap)** | Peer-to-peer skill exchange with time credits | JavaScript |
+| **[AegisPrime](https://github.com/viveak15620-glitch/AegisPrime)** | AI assistant powered by local LLMs via Ollama | FastAPI + Ollama |
 
 ## 🛠 Tech Stack
 
